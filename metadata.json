@@ -1,0 +1,5 @@
+{
+  "name": "Arcade Hub",
+  "description": "A collection of unblocked web games accessible via iframes.",
+  "requestFramePermissions": []
+}
